@@ -1,0 +1,13 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.env
+frontend/.env
+
+# Segredos e arquivos operacionais (nunca versionar)
+.env.*
+!.env.example
+*.log
+dist.tar.gz
+*.tar.gz
+MEMENTO*.md
